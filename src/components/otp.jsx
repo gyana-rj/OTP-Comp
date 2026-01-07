@@ -20,7 +20,7 @@ export function Otp({ number }){
         }} />)}
         </div>
         <br />
-        <Button disabled={disabled} > Sign up </Button>
+        <Button disabled={disabled} > Sign Up </Button>
         
     </div>
 }
